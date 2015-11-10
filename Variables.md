@@ -1,3 +1,5 @@
+# 1 Creación y uso de variables
+
 // declarar variable
 
 var color;
